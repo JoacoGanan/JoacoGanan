@@ -1,3 +1,5 @@
+![Peps Labs](peps-labs-logo.svg)
+
 # Hi, I'm Joaco 👋
 
 **I'm the founder of Peps Labs, home to six digital products: three online businesses and three apps.**
