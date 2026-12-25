@@ -1,7 +1,7 @@
 # Hi, I'm Joaco 👋
 
-**I've built six digital products: three online businesses and three apps.**
-I take them from the idea and the business model to the code, the launch and the day-to-day operation. I work at Mercado Libre and run my own projects from Córdoba, Argentina.
+**I'm the founder of Peps Labs, home to six digital products: three online businesses and three apps.**
+I take them from the idea and the business model to the code, the launch and the day-to-day operation. I work at Mercado Libre and run Peps Labs from Córdoba, Argentina.
 
 ## Online businesses
 
