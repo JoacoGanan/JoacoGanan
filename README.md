@@ -32,4 +32,4 @@ Compinche and Garagito need no account: your data stays on your phone.
 
 ## Get in touch
 
-Want to talk about product, or about one of these projects? Find me on [LinkedIn](https://www.linkedin.com/in/joaquin-gañan-6b003170/).
+Want to talk about product, or about one of these projects? Find me on [LinkedIn](https://www.linkedin.com/in/joaquin-gañan/).
